@@ -8,7 +8,8 @@ ignoreFiles:
 #  - "content/jp/post/draft"
 #  - "content/jp/link/.*"
 
-languageCode: en-us
+#languageCode: en-us
+locale: en-us
 #theme: photophobia
 
 DefaultContentLanguage: jp
