@@ -1,7 +1,7 @@
 ---
 title: "LinuCレベル1の受験記録"
 date: 2025-05-22
-categories: [Misc]
+categories: [Tech]
 tags: [exam]
 description: ""
 draft: false
