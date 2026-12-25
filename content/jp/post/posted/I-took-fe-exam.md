@@ -1,7 +1,7 @@
 ---
 title: "基本情報技術者試験の受験記録"
 date: 2025-05-24
-categories: [Tech]
+categories: [Misc]
 tags: [exam]
 description: ""
 draft: false
